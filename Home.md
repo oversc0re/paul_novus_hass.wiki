@@ -109,9 +109,9 @@ If a slave does not respond to ping, master keeps resending pings at 1s interval
       06 : Auto
 
 **Subcmd 09: Time left to filter replacement**
-There are two vairants of subcmd 09. 
+There are two variants of subcmd 09. 
 
-    Size: 25 does not seem to have any usefull information
+    Size: 25 does not seem to have any useful information
     dst:0100, cmd:85, size:025, ts:002354.957, delta_t:50.013336 data:b'09000020202020202020202020202020202025001655000400'
     
     Size: 32 holds time left to filter replacement
@@ -133,12 +133,12 @@ There are two vairants of subcmd 09.
     MM - total operating hours min
     HH - total operating hours
     DDDD - total operating hours day
-    YY - total operatiing hours year
+    YY - total operating hours year
     TTTT temperatures (as in subcmd 44) 
     mm - fan operating hours min
     hh - fan operating hours
     dddd - fan operating hours day
-    yy - fan operatiing hours year
+    yy - fan operating hours year
 
 **Subcmd 44: Temperatures**
 
